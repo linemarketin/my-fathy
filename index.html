@@ -7,16 +7,16 @@
     <!-- Google Site Verification (placeholder) -->
     <meta name="google-site-verification" content="your-verification-code" />
     
-    <!-- Google tag (gtag.js) - Google Ads Tracking (placeholder) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-XXXXXXXXX"></script>
+    <!-- Google tag (gtag.js) - NEW TRACKING CODE -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18316314060"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-      gtag('config', 'AW-XXXXXXXXX');
+      gtag('config', 'AW-18316314060');
     </script>
 
-    <!-- Event snippets (placeholder) -->
+    <!-- Event snippet for نقرة صادرة إلى الخارج conversion page -->
     <script>
     function gtag_report_conversion(url) {
       var callback = function () {
@@ -25,26 +25,14 @@
         }
       };
       gtag('event', 'conversion', {
-          'send_to': 'AW-XXXXXXXXX/XXXXXXX',
-          'event_callback': callback
-      });
-      return false;
-    }
-    function gtag_report_conversion_2(url) {
-      var callback = function () {
-        if (typeof(url) != 'undefined') {
-          window.location = url;
-        }
-      };
-      gtag('event', 'conversion', {
-          'send_to': 'AW-XXXXXXXXX/YYYYYYY',
+          'send_to': 'AW-18316314060/wr2hCNDKudMcEMyL851E',
           'event_callback': callback
       });
       return false;
     }
     </script>
 
-    <!-- Call and WhatsApp tracking functions -->
+    <!-- Call and WhatsApp tracking functions (using the new conversion function) -->
     <script>
     function makePhoneCall(phoneNumber) {
       var cleanNumber = String(phoneNumber).replace(/[\s\-]/g, '');
@@ -56,11 +44,9 @@
         }
       }
       var telUrl = 'tel:' + cleanNumber;
+      // Use the new conversion function
       if (typeof gtag_report_conversion === 'function') {
         gtag_report_conversion(telUrl);
-      }
-      if (typeof gtag_report_conversion_2 === 'function') {
-        gtag_report_conversion_2(telUrl);
       }
       setTimeout(function() {
         window.location.href = telUrl;
@@ -71,9 +57,6 @@
     function trackWhatsAppClick(url) {
       if (typeof gtag_report_conversion === 'function') {
         gtag_report_conversion(url);
-      }
-      if (typeof gtag_report_conversion_2 === 'function') {
-        gtag_report_conversion_2(url);
       }
       setTimeout(function() {
         window.open(url, '_blank');
@@ -1018,9 +1001,6 @@
             e.preventDefault();
             if (typeof gtag_report_conversion === 'function') {
                 gtag_report_conversion();
-            }
-            if (typeof gtag_report_conversion_2 === 'function') {
-                gtag_report_conversion_2();
             }
             alert('شكراً لتواصلكم مع شركة مستقبل الخليج للمقاولات العامة! سيتم الاتصال بكم فوراً لتأكيد موعد الخدمة والكشف المجاني.');
             this.reset();
